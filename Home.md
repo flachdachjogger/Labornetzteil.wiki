@@ -1,5 +1,7 @@
 Cisco Labornetzteil (34-1535-01)
-...Zu Twitterpost: Twitter
+***
+
+...Zu Twitterpost: [Twitter](https://twitter.com/_dritter/status/1081385050330091520)
 
 
 In meinem Fall gekaufte Hardware:
