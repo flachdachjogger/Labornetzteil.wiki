@@ -38,3 +38,7 @@ Die dienen nur dazu das Leergehäuse für die DPS5020 an das Cisco Gehäuse zu s
 Die Kabel dienen dazu die Kabel vom Cisco Netzteil zu verlängern damit sie in das Leergehäuse reichen und die DPS Module an die Bananenbuchsen zu verbinden.
 Die Kabel hab ich dazu nicht extra bestellt sondern hatte ich noch rum liegen.
 
+*Festwiderstand 100kohm (leistung egal, sollte jedenfalls kleine baugröße haben und einen Trimmpoti mit 200Kohm.
+Die Widerstaände werden in Reihe geschalten und ermöglicht das feintrimmen und manipulieren der Cisco Netztelspannung.
+Default sind es 42VDC, mit den Trimmer ist es möglich die Spannung auf ca.50V hoch zu schrauben.
+
