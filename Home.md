@@ -10,7 +10,7 @@ In meinem Fall gekaufte Hardware:
 * 2x DPS5020    
 Bezugsquelle: direkt beim Hersteller per Alibaba
 Kosten: ca.40$ /Stk mit Bluetooth und USB
-[rdTech](https://rdtech.en.alibaba.com/?spm=a2700.details.cordpanyb.1.6f8a1446L4ZRKb) mit Bluetooth und USB Schnittstelle wobei man nur eins von beidem anschließen kann. Man muss sich entscheiden was man davon nutzen möchte.
+[rdTech](https://rdtech.en.alibaba.com/?spm=a2700.details.cordpanyb.1.6f8a1446L4ZRKb) Schnittstellen wie USB oder Bluetooth geht nicht auf einmal. Man muss sich entscheiden was man davon nutzen möchte, entweder Bluetooth oder USB.
 Open DPS bei bedarf: [OpenDPS](https://johan.kanflo.com/category/opendps/)
 
 * 1xVPE (8 Stk.) Packung Gummifüße Schraubbar
